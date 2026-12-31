@@ -6,7 +6,7 @@ Public repository for open-source connectors, examples and reusable tools produc
 
 | Project | Description | Status |
 | --- | --- | --- |
-| [odoo19-mcp](odoo19-mcp/) | MCP server for Odoo 19 | Planned — no implementation published yet |
+| [odoo19-mcp](odoo19-mcp/) | MCP server for Odoo 19 | Available |
 
 Each project has its own README, license and tests. The repository uses the MIT license for its original contributions unless a project specifies otherwise. Third-party dependencies retain their respective licenses.
 
